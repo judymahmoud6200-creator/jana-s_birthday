@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>I told the moon about you — 25.08</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <div id="loader" class="loader-screen">
+    <div class="loader-inner">
+      <span class="moon-mini">☾</span>
+      <p>preparing something for janjontii...</p>
+      <div class="loader-bar"><span></span></div>
+      <small>done.</small>
+    </div>
+  </div>
+
+  <main id="site" class="site hidden">
+    <section class="hero screen-section" id="home">
+      <div class="top-mark">25.08</div>
+      <div class="moon-orbit"><span>✦</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">a little corner of the internet</p>
+        <h1>I told the moon<br><em>about you.</em></h1>
+        <p class="subcopy">and apparently, it remembered.</p>
+        <button class="primary-btn" data-scroll="#welcome">enter <span>→</span></button>
+      </div>
+      <div class="scroll-hint">scroll gently ↓</div>
+    </section>
+
+    <section class="welcome section" id="welcome">
+      <div class="section-label">01 / welcome</div>
+      <div class="center-block">
+        <p class="eyebrow">happy birthday, janjontii ♡</p>
+        <h2>I made you<br><em>a little world.</em></h2>
+        <p>There are a few things waiting for you here.<br>Some are obvious. Some are not.</p>
+        <div class="progress-card">
+          <div class="progress-top"><span>YOUR BIRTHDAY QUEST</span><strong id="progressText">0 / 6 unlocked</strong></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+        </div>
+        <button class="primary-btn" data-scroll="#mood">start the quest →</button>
+      </div>
+    </section>
+
+    <section class="section mood-section" id="mood">
+      <div class="section-label">02 / choose your mood</div>
+      <div class="section-head">
+        <p class="eyebrow">before we start...</p>
+        <h2>What kind of birthday<br><em>are you having?</em></h2>
+      </div>
+      <div class="mood-grid">
+        <button class="mood-card" data-mood="soft"><span>☁</span><b>Soft Day</b><small>quiet & cozy</small></button>
+        <button class="mood-card" data-mood="pink"><span>♡</span><b>Pink Day</b><small>cute & chaotic</small></button>
+        <button class="mood-card" data-mood="blue"><span>◌</span><b>Blue Day</b><small>calm & dreamy</small></button>
+        <button class="mood-card" data-mood="main"><span>✦</span><b>Main Character</b><small>obviously.</small></button>
+      </div>
+      <p class="tiny-note" id="moodNote"></p>
+    </section>
+
+    <section class="section archives" id="archives">
+      <div class="section-label">03 / jana archives</div>
+      <div class="section-head">
+        <p class="eyebrow">a highly unofficial collection</p>
+        <h2>things that feel<br><em>very you.</em></h2>
+      </div>
+      <div class="scrapbook" id="scrapbook">
+        <article class="photo-card tilt-a"><img src="pics\pink_lilies.jpeg" alt="pink lilies"><span>pink lilies</span></article>
+        <article class="photo-card tilt-b"><img src="pics\books.jpeg" alt="books"><span>one more chapter</span></article>
+        <article class="note-card note-blue"><span>tiny note</span><p>proof that the world contains too many things that remind me of you.</p></article>
+        <article class="photo-card tilt-c"><img src="pics\grey_cat.jpeg" alt="cat"><span>gray cat</span></article>
+        <article class="photo-card tilt-d"><img src="pics\moon.jpeg" alt="moon"><span>the moon knows</span></article>
+        <article class="photo-card tilt-e"><img src="pics\violen.jpeg" alt="violin"><span>strings & sounds</span></article>
+        <article class="photo-card tilt-f"><img src="pics\drawing.jpeg" alt="drawing"><span>something you made</span></article>
+        <article class="photo-card tilt-g"><img src="pics\horse.jpeg" alt="horse"><span>soft creatures</span></article>
+        <article class="note-card note-pink"><span>JANA STARTER PACK</span><p>books · cats · music · games · art · cooking · nature · too many interests to fit here</p></article>
+        <article class="photo-card tilt-h"><img src="pics\swan2.jpeg" alt="swan"><span>quiet water</span></article>
+        <article class="photo-card tilt-i"><img src="pics\owl.jpeg" alt="owl"><span>night owl</span></article>
+        <article class="photo-card tilt-j"><img src="pics\chess.jpeg" alt="chess"><span>one chess game (and a headache)</span></article>
+        <button class="secret secret-archive" data-secret="eyes" aria-label="hidden secret">✦</button>
+      </div>
+      <div class="archive-footer">somewhere in here, there is a little thing you might miss.</div>
+      <button class="ghost-btn next-btn" data-scroll="#openwhen">continue →</button>
+    </section>
+
+    <section class="section openwhen" id="openwhen">
+      <div class="section-label">04 / open when</div>
+      <div class="section-head">
+        <p class="eyebrow">for future Jana</p>
+        <h2>open one<br><em>whenever you need it.</em></h2>
+      </div>
+      <div class="envelope-grid">
+        <button class="envelope" data-message="happy"><span>♡</span><b>when you're happy</b><small>open me</small></button>
+        <button class="envelope" data-message="bored"><span>☁</span><b>when you're bored</b><small>open me</small></button>
+        <button class="envelope" data-message="laugh"><span>✦</span><b>when you need a laugh</b><small>open me</small></button>
+        <button class="envelope" data-message="reminder"><span>○</span><b>when you need a reminder</b><small>open me</small></button>
+        <button class="envelope" data-message="miss"><span>☾</span><b>when you miss me</b><small>open me</small></button>
+      </div>
+      <div id="messagePanel" class="message-panel" aria-hidden="true">
+        <button class="close-message" aria-label="close">×</button>
+        <div class="message-paper">
+          <p id="messageTitle" class="eyebrow"></p>
+          <div id="messageBody" class="handwritten"></div>
+        </div>
+      </div>
+      <button class="ghost-btn next-btn" data-scroll="#quiz">ready for the quiz? →</button>
+    </section>
+
+    <section class="section quiz" id="quiz">
+      <div class="section-label">05 / do you know your lore?</div>
+      <div class="quiz-shell">
+        <div class="quiz-top"><span id="qCounter">Question 01 / 10</span><span id="scoreText">score: 0</span></div>
+        <div class="quiz-card">
+          <p class="eyebrow">how well do I know you?</p>
+          <h2 id="questionText"></h2>
+          <div id="answers" class="answers"></div>
+          <p id="quizFeedback" class="quiz-feedback"></p>
+          <button id="nextQuestion" class="primary-btn hidden">next →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section songs" id="songs">
+      <div class="section-label">06 / songs that feel like you</div>
+      <div class="section-head">
+        <p class="eyebrow">four little reasons</p>
+        <h2>songs that make me<br><em>think of you.</em></h2>
+      </div>
+      <div class="song-list">
+        <article class="song-card">
+          <div class="song-num">01</div><div class="song-main"><b>Heaven Can Wait</b><span>Michael Jackson</span></div>
+          <button class="song-toggle" data-audio="heaven">read note</button>
+          <div class="song-note" id="note-heaven">I love this song so, so much, and I always think of you when I hear it because he keeps talking about not wanting to leave the person he loves behind, and not wanting to die because he's afraid of leaving her alone and being worried about what might happen to her after he's gone.<br><br>And I genuinely feel like I don't want to leave you alone in any situation either. I don't even want to die and leave you by yourself because I'm scared for you.<br><br><b>You're my baby in this situation.</b></div>
+        </article>
+        <article class="song-card">
+          <div class="song-num">02</div><div class="song-main"><b>I'll Call U Mine</b><span>girl in red</span></div>
+          <button class="song-toggle" data-audio="mine">read note</button>
+          <div class="song-note" id="note-mine">Girl in red songs in general always hit differently, but this one especially reminds me of you. I feel like the song is about wanting the other person to show you that they care, that they're there, and that they'll stay even through your bad days.<br><br><b>And you're the only one that I wish to stay with me and love me this much.</b></div>
+        </article>
+        <article class="song-card">
+          <div class="song-num">03</div><div class="song-main"><b>No One Noticed</b><span>The Marías</span></div>
+          <button class="song-toggle" data-audio="noticed">read note</button>
+          <div class="song-note" id="note-noticed"><b>All of the lyrics are so good.</b> I'm thinking about you as the person I would say these lyrics to, and the part about flying to your city excited to see your face is not helping at all. 😭</div>
+        </article>
+        <article class="song-card">
+          <div class="song-num">04</div><div class="song-main"><b>Paranoia</b><span>The Marías</span></div>
+          <button class="song-toggle" data-audio="paranoia">read note</button>
+          <div class="song-note" id="note-paranoia"><b>Just feel it.</b> I'm gonna leave this one for you to feel the music and the lyrics.</div>
+        </article>
+      </div>
+      <p class="music-note">The little audio buttons can be connected to your own song files later. The notes work without them.</p>
+    </section>
+
+    <section class="section secrets" id="secrets">
+      <div class="section-label">07 / little things</div>
+      <div class="section-head">
+        <p class="eyebrow">there are still little things hiding around here.</p>
+        <h2>you'll know<br><em>when you find them.</em></h2>
+      </div>
+      <div class="secret-room">
+        <div class="secret-scene">
+          <span class="decor decor-moon">☾</span>
+          <span class="decor decor-cat orange-cat">●</span>
+          <span class="decor decor-cat gray-cat">●</span>
+          <span class="decor decor-star">✦</span>
+          <span class="decor decor-heart">♡</span>
+          <button class="secret s1" data-secret="laugh" aria-label="hidden secret">✧</button>
+          <button class="secret s2" data-secret="voice" aria-label="hidden secret">·</button>
+          <button class="secret s3" data-secret="judy" aria-label="hidden secret">☁</button>
+          <button class="secret s4" data-secret="yell" aria-label="hidden secret">+</button>
+          <button class="secret s5" data-secret="nature" aria-label="hidden secret">⌁</button>
+          <button class="secret s6" data-secret="eyes" aria-label="hidden secret">◉</button>
+        </div>
+        <div class="secret-counter"><span id="secretCount">0 / 6</span> little things found</div>
+        <p class="tiny-note">You don't have to find them all right away. Take your time.</p>
+      </div>
+    </section>
+
+    <section class="section final-gate" id="finalGate">
+      <div class="center-block">
+        <span class="big-moon">☾</span>
+        <p class="eyebrow">quest complete</p>
+        <h2 id="finalGateTitle">you found everything.</h2>
+        <p>but there's one last thing.</p>
+        <button class="primary-btn" id="openLetter">open it →</button>
+      </div>
+    </section>
+
+    <section class="section letter" id="letter">
+      <div class="section-label">08 / one last thing</div>
+      <div class="letter-paper">
+        <p class="eyebrow">for janjontii</p>
+        <div class="arabic-letter" dir="rtl" lang="ar">
+          <p>وَمَا يَحْوِي كَلَامِي إِلَّا القَلِيلَ،<br>
+          وَحِيَلُكِ تَخَالِينَ أَنَّ كَثِيرًا مَا يَتَغَنَّجُ لِسَانِي!<br>
+          عَيْبٌ عَلَيْهِ أَنْ يُدْنِيَ مِنْ شَأْنِ مَا بِدَاخِلِي وَوِجْدَانِي،<br>
+          أَجِدُ نَفْسِي وَلِهَةً..<br>
+          وَالقَمَرُ لَمْ تَأْنَسْ لَهُ وَحْدَتُهُ، فَرَثَى بِهِ مُسْتَمِعًا عَنْكِ،<br>
+          أُحَدِّثُهُ اليَوْمَ عَنْ أَعْيُنِكِ.. وَغَدًا عَنْ ثَغْرِكِ المُبْتَسِمِ.<br>
+          أَهَابُ أَنْ أُكْمِلَ تَذَكُّرَكِ فَيَتُوهَ صَدَى أَذْهَانِي سَرَابًا،<br>
+          وَلَا يَدُومُ سِوَاكِ.. شَامِخَةً حَاضِرَةً فِي ذِهْنِي،<br>
+          حَتَّى وَإِنْ نَامَ جَفْنِي.. أَنْتِ بَاقِيَةٌ.<br>
+          وَلَا كَثِيرٌ عَلَى مَنْ تَبَسَّمَ القَمَرُ فِي مَوْلِدِهَا لَامِعًا،<br>
+          يُخَلَّدُ.. كَمَا تُخَلَّدُ عَلَيَّ ابْتِسَامَتُكِ!<br>
+          وُرُودُكِ فِي بُسْتَانِي، بِكَرَامَةِ سُيُوفِ المُحَارِبِينَ تَقِفُ بِقَوَامٍ نَبِيلٍ،<br>
+          وَالزَّهْرُ مِنْهَا أَقْرَبُ مَا فِي قَلْبِي مِنَ الهَوَى.<br>
+          وَلَا أَغْفُلُ عَنْ بَهَاءِ أَحْجَارِكِ.. وَلَكِنِّي أَتَعَذَّرُ عَنْهَا مُبْتَعِدَةً،<br>
+          فَلُجُوءُ الغَزَلِ لِغَيْرِ مُقْلَتَيْكِ.. أَدْنَسُ جَرِيمَةٍ!<br>
+          كُلُّ مَا هُوَ بُنِّيٌّ.. بَهِيٌّ،<br>
+          أَمِيلُ أَنَا لِكُلِّ مَلَذَّةٍ تُشْبِهِ أَعْيُنَكِ،<br>
+          وَحَرَامٌ عَلَيَّ الكُؤُوسُ.. لَكِنِّي أُقْسِمُ أَنَّ لَذَّةَ أَعْيُنِكِ تُذْهِبُ وَأَطْيَبُ!<br>
+          أُمْسِي مُذْعَرَةً أَخَافُ أَنْ تُحْرَمَ عَلَيَّ وَلَمْ أَذُقْ كُلَّ حَبَّةٍ مِنْهَا،<br>
+          وَلَمْ أَذُقْ كُلَّ مَلَذَّاتِ الدُّنَا مُجَمَّعَةً،<br>
+          لَا كَأْسًا وَلَا خَمْرًا يُضَاهِي مَا تَحْضُنُهُ عَيْنَاكِ!<br>
+          وَكَمْ تَقْسَى عَلَيْكِ نَفْسُكِ،<br>
+          وَبِحُبِّي لَكِ.. مَا كَانَ أَحَدٌ لَيَصِلَنَّ لِرِمْشِ عَيْنٍ لَوْ بَيْنَ يَدَيَّ!<br>
+          خَائِرَةً أُرَدُّ.. ضَعِيفَةَ السَّنَدِ،<br>
+          وَلَا نِهَايَةَ تَأْبَى أَنْ تَرْتَقِيَ وَتَصِلَكِ،<br>
+          فَأَنْتِ العَدُوُّ وَالحَلِيفُ.. يَجْمَعُ لِي كُلَّ مَا أَنَا فِيهِ ضَعِيفَةٌ.<br>
+          فِي الخَامِسِ وَالعِشْرِينَ مِنْ آب أُحِبُّكِ وَأَهْوَاكِ....<br>
+          وَيَا لَيْتَ لَمْ يَكُنِ اللِّسَانُ أَبْكَمَ عَنِ المَزِيدِ مِنْ هَوَايَ وَعِشْقِي،<br>
+          وَإِلَّا مَا جَنَى قَلَمًا أَشْعَرَ مِمَّا قَدْ يُكْتَبُ لَكِ يَا جَنَى.</p>
+        </div>
+        <div class="signature">your Judy ♡</div>
+      </div>
+    </section>
+
+    <section class="final section" id="final">
+      <div class="final-moon">☾</div>
+      <p class="eyebrow">the moon knows now.</p>
+      <h2>I told the moon<br><em>about you.</em></h2>
+      <p class="final-line">Happy birthday, janjontii ♡</p>
+      <p class="date">25.08</p>
+      <p class="signature">your Judy</p>
+      <button class="ghost-btn" id="replay">start over ↻</button>
+    </section>
+  </main>
+
+  <div id="secretModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="secret-modal-card">
+      <button class="close-secret" aria-label="close">×</button>
+      <div class="found-star">✦</div>
+      <p class="eyebrow">you found me!</p>
+      <h2 id="secretTitle"></h2>
+      <p id="secretText" class="handwritten secret-message"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
